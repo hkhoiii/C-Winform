@@ -1,0 +1,7 @@
+D:\Programming exercises\C# & Winform\Lap01_01\Lap01_02\bin\Debug\Lap01_02.exe.config
+D:\Programming exercises\C# & Winform\Lap01_01\Lap01_02\bin\Debug\Lap01_02.exe
+D:\Programming exercises\C# & Winform\Lap01_01\Lap01_02\bin\Debug\Lap01_02.pdb
+D:\Programming exercises\C# & Winform\Lap01_01\Lap01_02\obj\Debug\Lap01_02.csproj.AssemblyReference.cache
+D:\Programming exercises\C# & Winform\Lap01_01\Lap01_02\obj\Debug\Lap01_02.csproj.CoreCompileInputs.cache
+D:\Programming exercises\C# & Winform\Lap01_01\Lap01_02\obj\Debug\Lap01_02.exe
+D:\Programming exercises\C# & Winform\Lap01_01\Lap01_02\obj\Debug\Lap01_02.pdb

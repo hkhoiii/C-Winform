@@ -1,0 +1,70 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Programming exercises\\C# \u0026 Winform\\Lap04_01\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{D8E7706F-1F72-4A1C-9DB5-6FCBE01A0A2B}|Lap04_01\\Lap04_01.csproj|d:\\programming exercises\\c# \u0026 winform\\lap04_01\\lap04_01\\models\\studentcontextdb.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D8E7706F-1F72-4A1C-9DB5-6FCBE01A0A2B}|Lap04_01\\Lap04_01.csproj|solutionrelative:lap04_01\\models\\studentcontextdb.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1D3FF90-4C33-46BD-BCD5-81F7949FE88B}|Lap04_03\\Lap04_03.csproj|d:\\programming exercises\\c# \u0026 winform\\lap04_01\\lap04_03\\form3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1D3FF90-4C33-46BD-BCD5-81F7949FE88B}|Lap04_03\\Lap04_03.csproj|solutionrelative:lap04_03\\form3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1D3FF90-4C33-46BD-BCD5-81F7949FE88B}|Lap04_03\\Lap04_03.csproj|D:\\Programming exercises\\C# \u0026 Winform\\Lap04_01\\lap04_03\\form3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{A1D3FF90-4C33-46BD-BCD5-81F7949FE88B}|Lap04_03\\Lap04_03.csproj|solutionrelative:lap04_03\\form3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "StudentContextDB.cs",
+              "DocumentMoniker": "D:\\Programming exercises\\C# \u0026 Winform\\Lap04_01\\Lap04_01\\Models\\StudentContextDB.cs",
+              "RelativeDocumentMoniker": "Lap04_01\\Models\\StudentContextDB.cs",
+              "ToolTip": "D:\\Programming exercises\\C# \u0026 Winform\\Lap04_01\\Lap04_01\\Models\\StudentContextDB.cs",
+              "RelativeToolTip": "Lap04_01\\Models\\StudentContextDB.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAA9AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-30T19:50:09.787Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form3.cs",
+              "DocumentMoniker": "D:\\Programming exercises\\C# \u0026 Winform\\Lap04_01\\Lap04_03\\Form3.cs",
+              "RelativeDocumentMoniker": "Lap04_03\\Form3.cs",
+              "ToolTip": "D:\\Programming exercises\\C# \u0026 Winform\\Lap04_01\\Lap04_03\\Form3.cs",
+              "RelativeToolTip": "Lap04_03\\Form3.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAAApwCAAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-30T19:33:22.293Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Form3.cs [Design]",
+              "DocumentMoniker": "D:\\Programming exercises\\C# \u0026 Winform\\Lap04_01\\Lap04_03\\Form3.cs",
+              "RelativeDocumentMoniker": "Lap04_03\\Form3.cs",
+              "ToolTip": "D:\\Programming exercises\\C# \u0026 Winform\\Lap04_01\\Lap04_03\\Form3.cs [Design]",
+              "RelativeToolTip": "Lap04_03\\Form3.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-30T19:28:23.128Z",
+              "EditorCaption": " [Design]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

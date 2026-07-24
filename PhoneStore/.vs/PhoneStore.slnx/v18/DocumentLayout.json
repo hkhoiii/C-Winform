@@ -1,0 +1,233 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Programming exercises\\C# \u0026 Winform\\PhoneStore\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{03F3877B-DA02-4683-B15C-D5DB1B0FF8F3}|PhoneStore\\PhoneStore.csproj|d:\\programming exercises\\c# \u0026 winform\\phonestore\\phonestore\\dal\\dataprovider.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{03F3877B-DA02-4683-B15C-D5DB1B0FF8F3}|PhoneStore\\PhoneStore.csproj|solutionrelative:phonestore\\dal\\dataprovider.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{03F3877B-DA02-4683-B15C-D5DB1B0FF8F3}|PhoneStore\\PhoneStore.csproj|d:\\programming exercises\\c# \u0026 winform\\phonestore\\phonestore\\forms\\invoiceform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{03F3877B-DA02-4683-B15C-D5DB1B0FF8F3}|PhoneStore\\PhoneStore.csproj|solutionrelative:phonestore\\forms\\invoiceform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{03F3877B-DA02-4683-B15C-D5DB1B0FF8F3}|PhoneStore\\PhoneStore.csproj|d:\\programming exercises\\c# \u0026 winform\\phonestore\\phonestore\\forms\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{03F3877B-DA02-4683-B15C-D5DB1B0FF8F3}|PhoneStore\\PhoneStore.csproj|solutionrelative:phonestore\\forms\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{03F3877B-DA02-4683-B15C-D5DB1B0FF8F3}|PhoneStore\\PhoneStore.csproj|d:\\programming exercises\\c# \u0026 winform\\phonestore\\phonestore\\forms\\customerform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{03F3877B-DA02-4683-B15C-D5DB1B0FF8F3}|PhoneStore\\PhoneStore.csproj|solutionrelative:phonestore\\forms\\customerform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{03F3877B-DA02-4683-B15C-D5DB1B0FF8F3}|PhoneStore\\PhoneStore.csproj|d:\\programming exercises\\c# \u0026 winform\\phonestore\\phonestore\\forms\\phoneform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{03F3877B-DA02-4683-B15C-D5DB1B0FF8F3}|PhoneStore\\PhoneStore.csproj|solutionrelative:phonestore\\forms\\phoneform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{03F3877B-DA02-4683-B15C-D5DB1B0FF8F3}|PhoneStore\\PhoneStore.csproj|d:\\programming exercises\\c# \u0026 winform\\phonestore\\phonestore\\bus\\invoicebus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{03F3877B-DA02-4683-B15C-D5DB1B0FF8F3}|PhoneStore\\PhoneStore.csproj|solutionrelative:phonestore\\bus\\invoicebus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{03F3877B-DA02-4683-B15C-D5DB1B0FF8F3}|PhoneStore\\PhoneStore.csproj|d:\\programming exercises\\c# \u0026 winform\\phonestore\\phonestore\\bus\\customerbus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{03F3877B-DA02-4683-B15C-D5DB1B0FF8F3}|PhoneStore\\PhoneStore.csproj|solutionrelative:phonestore\\bus\\customerbus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{03F3877B-DA02-4683-B15C-D5DB1B0FF8F3}|PhoneStore\\PhoneStore.csproj|d:\\programming exercises\\c# \u0026 winform\\phonestore\\phonestore\\bus\\phonebus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{03F3877B-DA02-4683-B15C-D5DB1B0FF8F3}|PhoneStore\\PhoneStore.csproj|solutionrelative:phonestore\\bus\\phonebus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{03F3877B-DA02-4683-B15C-D5DB1B0FF8F3}|PhoneStore\\PhoneStore.csproj|d:\\programming exercises\\c# \u0026 winform\\phonestore\\phonestore\\dal\\invoicedal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{03F3877B-DA02-4683-B15C-D5DB1B0FF8F3}|PhoneStore\\PhoneStore.csproj|solutionrelative:phonestore\\dal\\invoicedal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{03F3877B-DA02-4683-B15C-D5DB1B0FF8F3}|PhoneStore\\PhoneStore.csproj|d:\\programming exercises\\c# \u0026 winform\\phonestore\\phonestore\\dal\\customerdal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{03F3877B-DA02-4683-B15C-D5DB1B0FF8F3}|PhoneStore\\PhoneStore.csproj|solutionrelative:phonestore\\dal\\customerdal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{03F3877B-DA02-4683-B15C-D5DB1B0FF8F3}|PhoneStore\\PhoneStore.csproj|d:\\programming exercises\\c# \u0026 winform\\phonestore\\phonestore\\dal\\phonedal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{03F3877B-DA02-4683-B15C-D5DB1B0FF8F3}|PhoneStore\\PhoneStore.csproj|solutionrelative:phonestore\\dal\\phonedal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 8,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{0ad07096-bba9-4900-a651-0598d26f6d24}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "InvoiceForm.cs",
+              "DocumentMoniker": "D:\\Programming exercises\\C# \u0026 Winform\\PhoneStore\\PhoneStore\\Forms\\InvoiceForm.cs",
+              "RelativeDocumentMoniker": "PhoneStore\\Forms\\InvoiceForm.cs",
+              "ToolTip": "D:\\Programming exercises\\C# \u0026 Winform\\PhoneStore\\PhoneStore\\Forms\\InvoiceForm.cs",
+              "RelativeToolTip": "PhoneStore\\Forms\\InvoiceForm.cs",
+              "ViewState": "AgIAADoAAAAAAAAAAAAAAEcAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-01T14:39:12.791Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "CustomerForm.cs",
+              "DocumentMoniker": "D:\\Programming exercises\\C# \u0026 Winform\\PhoneStore\\PhoneStore\\Forms\\CustomerForm.cs",
+              "RelativeDocumentMoniker": "PhoneStore\\Forms\\CustomerForm.cs",
+              "ToolTip": "D:\\Programming exercises\\C# \u0026 Winform\\PhoneStore\\PhoneStore\\Forms\\CustomerForm.cs",
+              "RelativeToolTip": "PhoneStore\\Forms\\CustomerForm.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-01T14:38:26.105Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "PhoneForm.cs",
+              "DocumentMoniker": "D:\\Programming exercises\\C# \u0026 Winform\\PhoneStore\\PhoneStore\\Forms\\PhoneForm.cs",
+              "RelativeDocumentMoniker": "PhoneStore\\Forms\\PhoneForm.cs",
+              "ToolTip": "D:\\Programming exercises\\C# \u0026 Winform\\PhoneStore\\PhoneStore\\Forms\\PhoneForm.cs",
+              "RelativeToolTip": "PhoneStore\\Forms\\PhoneForm.cs",
+              "ViewState": "AgIAAD0AAAAAAAAAAAAkwFcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-01T14:38:18.839Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "InvoiceBUS.cs",
+              "DocumentMoniker": "D:\\Programming exercises\\C# \u0026 Winform\\PhoneStore\\PhoneStore\\BUS\\InvoiceBUS.cs",
+              "RelativeDocumentMoniker": "PhoneStore\\BUS\\InvoiceBUS.cs",
+              "ToolTip": "D:\\Programming exercises\\C# \u0026 Winform\\PhoneStore\\PhoneStore\\BUS\\InvoiceBUS.cs",
+              "RelativeToolTip": "PhoneStore\\BUS\\InvoiceBUS.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-01T14:37:23.62Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "DataProvider.cs",
+              "DocumentMoniker": "D:\\Programming exercises\\C# \u0026 Winform\\PhoneStore\\PhoneStore\\DAL\\DataProvider.cs",
+              "RelativeDocumentMoniker": "PhoneStore\\DAL\\DataProvider.cs",
+              "ToolTip": "D:\\Programming exercises\\C# \u0026 Winform\\PhoneStore\\PhoneStore\\DAL\\DataProvider.cs",
+              "RelativeToolTip": "PhoneStore\\DAL\\DataProvider.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAUwCgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-01T14:36:47.627Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "MainForm.cs",
+              "DocumentMoniker": "D:\\Programming exercises\\C# \u0026 Winform\\PhoneStore\\PhoneStore\\Forms\\MainForm.cs",
+              "RelativeDocumentMoniker": "PhoneStore\\Forms\\MainForm.cs",
+              "ToolTip": "D:\\Programming exercises\\C# \u0026 Winform\\PhoneStore\\PhoneStore\\Forms\\MainForm.cs",
+              "RelativeToolTip": "PhoneStore\\Forms\\MainForm.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-01T14:46:02.713Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "CustomerBUS.cs",
+              "DocumentMoniker": "D:\\Programming exercises\\C# \u0026 Winform\\PhoneStore\\PhoneStore\\BUS\\CustomerBUS.cs",
+              "RelativeDocumentMoniker": "PhoneStore\\BUS\\CustomerBUS.cs",
+              "ToolTip": "D:\\Programming exercises\\C# \u0026 Winform\\PhoneStore\\PhoneStore\\BUS\\CustomerBUS.cs",
+              "RelativeToolTip": "PhoneStore\\BUS\\CustomerBUS.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-01T14:37:05.76Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "PhoneBUS.cs",
+              "DocumentMoniker": "D:\\Programming exercises\\C# \u0026 Winform\\PhoneStore\\PhoneStore\\BUS\\PhoneBUS.cs",
+              "RelativeDocumentMoniker": "PhoneStore\\BUS\\PhoneBUS.cs",
+              "ToolTip": "D:\\Programming exercises\\C# \u0026 Winform\\PhoneStore\\PhoneStore\\BUS\\PhoneBUS.cs",
+              "RelativeToolTip": "PhoneStore\\BUS\\PhoneBUS.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-01T14:36:58.502Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "InvoiceDAL.cs",
+              "DocumentMoniker": "D:\\Programming exercises\\C# \u0026 Winform\\PhoneStore\\PhoneStore\\DAL\\InvoiceDAL.cs",
+              "RelativeDocumentMoniker": "PhoneStore\\DAL\\InvoiceDAL.cs",
+              "ToolTip": "D:\\Programming exercises\\C# \u0026 Winform\\PhoneStore\\PhoneStore\\DAL\\InvoiceDAL.cs",
+              "RelativeToolTip": "PhoneStore\\DAL\\InvoiceDAL.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-01T14:36:39.06Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "CustomerDAL.cs",
+              "DocumentMoniker": "D:\\Programming exercises\\C# \u0026 Winform\\PhoneStore\\PhoneStore\\DAL\\CustomerDAL.cs",
+              "RelativeDocumentMoniker": "PhoneStore\\DAL\\CustomerDAL.cs",
+              "ToolTip": "D:\\Programming exercises\\C# \u0026 Winform\\PhoneStore\\PhoneStore\\DAL\\CustomerDAL.cs",
+              "RelativeToolTip": "PhoneStore\\DAL\\CustomerDAL.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-01T14:36:32.403Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "PhoneDAL.cs",
+              "DocumentMoniker": "D:\\Programming exercises\\C# \u0026 Winform\\PhoneStore\\PhoneStore\\DAL\\PhoneDAL.cs",
+              "RelativeDocumentMoniker": "PhoneStore\\DAL\\PhoneDAL.cs",
+              "ToolTip": "D:\\Programming exercises\\C# \u0026 Winform\\PhoneStore\\PhoneStore\\DAL\\PhoneDAL.cs",
+              "RelativeToolTip": "PhoneStore\\DAL\\PhoneDAL.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-01T14:36:24.091Z",
+              "EditorCaption": ""
+            }
+          ]
+        },
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{40ea2e6b-2121-4bb8-a43e-c83c04b51041}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

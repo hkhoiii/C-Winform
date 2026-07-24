@@ -1,0 +1,18 @@
+﻿using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+namespace PhoneStore.Models
+{
+    internal class Invoice
+    {
+        public string Id { get; set; }
+        public string PhoneId { get; set; }
+        public string CustomerId { get; set; }
+        public int Quantity { get; set; }
+        public decimal Total { get; set; }
+        public DateTime Date { get; set; }
+    }
+}
